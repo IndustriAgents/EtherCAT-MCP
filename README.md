@@ -1,5 +1,7 @@
 # EtherCAT MCP Server
 
+[Quick start](#quick-start) · [Install](#install) · [Protocol directory](https://github.com/IndustriAgents/IndustriConnect#projects-overview) · [Security](SECURITY.md)
+
 [![CI](https://github.com/IndustriAgents/EtherCAT-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/IndustriAgents/EtherCAT-MCP/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-compatible-purple)](https://modelcontextprotocol.io)
@@ -483,3 +485,7 @@ MIT — see [LICENSE](LICENSE).
 
 See [protocol research, capability matrix and verification limits](docs/protocol-research.md)
 for the supported backend scope and agent workflow.
+
+## Community resources
+
+[Project standards](https://github.com/IndustriAgents/.github/blob/main/PROJECT_STANDARDS.md) · [Get help](https://github.com/IndustriAgents/.github/blob/main/SUPPORT.md) · [Research and roadmap](https://github.com/IndustriAgents/.github/blob/main/ROADMAP.md)
