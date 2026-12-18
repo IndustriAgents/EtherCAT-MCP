@@ -1,5 +1,5 @@
 [project]
-name = "industriagents-ethercat-mcp"
+name = "ethercat-mcp-server"
 version = "0.3.0"
 description = "Model Context Protocol server for EtherCAT (PySOEM + MCP tooling)."
 readme = "README.md"
@@ -26,6 +26,7 @@ Repository = "https://github.com/IndustriAgents/EtherCAT-MCP"
 
 [project.scripts]
 ethercat-mcp = "ethercat_mcp.cli:main"
+ethercat-mcp-server = "ethercat_mcp.cli:main"
 
 [dependency-groups]
 dev = [

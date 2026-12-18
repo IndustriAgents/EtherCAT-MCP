@@ -1,4 +1,4 @@
-# Release industriagents-ethercat-mcp
+# Release ethercat-mcp-server
 
 Each repository releases independently. No shared package or new repository is
 required. The source distribution, wheel and npm tarball carry version 0.3.0.
@@ -14,7 +14,7 @@ required. The source distribution, wheel and npm tarball carry version 0.3.0.
 6. Configure [npm trusted publishing](https://docs.npmjs.com/trusted-publishers/)
    for the same repository/workflow, environment `npm`. A first publication may
    require the maintainer's authenticated npm session before this relationship
-   can be configured. The intended package is `industriagents-ethercat-mcp`.
+   can be configured. The intended package is `ethercat-mcp-server`.
 7. Publish tag `v0.3.0` only after checks pass. The workflow builds once and
    publishes those artifacts to both registries; it never rebuilds in the
    publication jobs. A manual workflow run on a branch builds without publishing.

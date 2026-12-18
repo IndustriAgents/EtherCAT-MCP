@@ -108,7 +108,7 @@ def test_server_stdout_is_only_json_rpc(tmp_path: Path) -> None:
                 proc.kill()
                 proc.wait()
     assert rest.strip() == ""
-    assert replies[1]["result"]["serverInfo"]["version"] == version("industriagents-ethercat-mcp")
+    assert replies[1]["result"]["serverInfo"]["version"] == version("ethercat-mcp-server")
     assert len(replies[2]["result"]["tools"]) == 11
     envelopes = {
         name: json.loads(replies[n]["result"]["content"][0]["text"])
