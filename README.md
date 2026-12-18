@@ -41,8 +41,9 @@ EtherCAT-MCP/                  # mirrored into IndustriConnect as EtherCAT-Proje
 
 ## Install
 
-> **0.3.0 package and tool migration:** Install `industriagents-ethercat-mcp`
-> from npm (requires uv) or PyPI; the command remains `ethercat-mcp`.
+> **0.3.0 package and tool migration:** Install `ethercat-mcp-server`
+> from npm (requires uv) or PyPI (0.3.0 was published as
+> `industriagents-ethercat-mcp`); the command remains `ethercat-mcp`.
 > The advertised catalog now contains **11 tools**. Older tool names in
 > the examples below remain compatibility calls. See the
 > [architecture and canonical tool guide](docs/architecture.md)

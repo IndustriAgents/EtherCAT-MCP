@@ -1,11 +1,12 @@
 {
-  "name": "industriagents-ethercat-mcp",
+  "name": "ethercat-mcp-server",
   "version": "0.3.0",
   "description": "Independent EtherCAT MCP server; versioned Python wheel launcher (requires uv).",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "ethercat-mcp": "bin/cli.mjs"
+    "ethercat-mcp": "bin/cli.mjs",
+    "ethercat-mcp-server": "bin/cli.mjs"
   },
   "files": [
     "bin/",

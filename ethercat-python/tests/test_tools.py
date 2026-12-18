@@ -150,7 +150,7 @@ async def test_every_tool_is_listed_with_a_description(server: EthercatMCPServer
 
 
 def test_server_version_is_the_package_version(server: EthercatMCPServer) -> None:
-    assert server.mcp._mcp_server.version == __version__ == version("industriagents-ethercat-mcp")
+    assert server.mcp._mcp_server.version == __version__ == version("ethercat-mcp-server")
 
 
 @pytest.mark.anyio
